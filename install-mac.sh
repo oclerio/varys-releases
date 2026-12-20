@@ -1,7 +1,7 @@
 #!/bin/bash
 # Instalador do Varys Monitor para macOS.
 #
-#   curl -fsSL https://varys.oclerio.com/install-mac | bash
+#   curl -fsSL https://raw.githubusercontent.com/oclerio/varys-releases/main/install-mac.sh | bash
 #
 # POR QUE UM SCRIPT, e não só o DMG na landing page:
 #
